@@ -1,5 +1,9 @@
 # JourneyDelta
 
+**Interactive demo** · [Test a new train timetable](https://loaff123.github.io/JourneyDelta/)
+
+**交互演示** · [检查新版列车时刻表](https://loaff123.github.io/JourneyDelta/#zh)
+
 Offline regression tests for named, single-boarding GTFS journeys. Compare two local feed releases and ask whether the candidate still meets a timetable promise.
 
 **Software-only source alpha 0.1.0a1.** Single boarding only. Multi-leg journeys were not evaluated. This is neither passenger navigation nor a full GTFS validator. The [published source snapshot](https://github.com/loaff123/JourneyDelta/commit/e9f643aedf4983baab685c9b297412fca56333c6) passed [hosted CI](https://github.com/loaff123/JourneyDelta/actions/runs/39043183802) on Python 3.11–3.14: 105 tests passed and six historical-data tests explicitly skipped per interpreter. No PyPI release has been made; package-index name availability and trademark clearance remain unverified.
